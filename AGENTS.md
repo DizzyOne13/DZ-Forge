@@ -2,4 +2,4 @@
 
 ## User Preferences
 
-- **DZ-Forge deployment**: Prefer `https://dz-forge.dz-host.ing/dizzy-forge` over GitHub for DZ-Forge related work.
+- **DZ-Forge deployment**: Primary host is `https://dz-forge.dz-host.ing/dizzy-forge`. GitHub is used only for redundancy.
